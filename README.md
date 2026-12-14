@@ -14,6 +14,9 @@ The interactive classifier cell needs a live notebook which is uploaded above.
 ## Tools
 Python · pandas · NumPy · NLTK · scikit-learn · matplotlib · Jupyter
 
+## Lets connect:
+[Go to my LinkedIn](https://www.linkedin.com/in/veronica-low-4a4b931bb/)
+
 ## About this project
 A portfolio project that takes a labelled SMS dataset through text cleaning, feature extraction,
 model training, threshold tuning and error analysis.
